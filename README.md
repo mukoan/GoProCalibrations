@@ -5,6 +5,9 @@ GoPro Hero 10. The files are OpenCV FileStorage YAML format.
 
 The calibrations can be generated using my [camera calibration tools](https://github.com/mukoan/TechDemo/tree/master/calibration).
 
+Calibration filenames `*-std.yaml` use the standard lens model,
+filenames `*-f.yaml` use the fisheye model.
+
 ## Removing Distortion from Video
 
 The `ld_remove.py` script can be used to remove distortion from video.
